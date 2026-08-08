@@ -1,0 +1,10 @@
+[
+  {
+    "account": "roger_roan",
+    "functions": ["base", "perflexity"]
+  },
+  {
+    "account": "deef_kuo",
+    "functions": ["base", "perflexity"]
+  }
+]
