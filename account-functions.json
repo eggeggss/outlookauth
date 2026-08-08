@@ -6,5 +6,19 @@
   {
     "account": "deef_kuo",
     "functions": ["base", "perflexity"]
+  },
+  {
+    "account": "ivy_chiu",
+    "functions": [
+      "base",
+      "perflexity"
+    ]
+  },
+  {
+    "account": "harry_hsiao",
+    "functions": [
+      "base",
+      "perflexity"
+    ]
   }
 ]
