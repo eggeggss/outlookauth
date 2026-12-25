@@ -3,5 +3,5 @@
   "url": "https://eggeggss.github.io/outlookauth/ARC-Outlook-Helper.zip",
   "releaseDate": "2026-12-25",
   "minVersion": "1.0.0.0",
-  "notes": "1.0.0.9: Summarize up to 100 emails"
+  "notes": "1.0.0.9: Summarize up to 100 emails; test key moved out of package"
 }
