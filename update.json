@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0.8",
+  "version": "1.0.0.9",
   "url": "https://eggeggss.github.io/outlookauth/ARC-Outlook-Helper.zip",
   "releaseDate": "2026-12-25",
   "minVersion": "1.0.0.0",
-  "notes": "1.0.0.8: auto-update (client checks GitHub Pages on startup, applies on Outlook close)"
+  "notes": "auto-update smoke test"
 }
